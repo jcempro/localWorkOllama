@@ -1,0 +1,41 @@
+{
+  "schema": "request-source/v1",
+  "thread_id": "01a21cfa-c416-7fc2-acfa-cf403c53e85c",
+  "repoPath": "C:/auto-local",
+  "captured_at": "2026-11-27T12:31:32.104Z",
+  "source": "prompt.md",
+  "sha256": "eb5d902d4c10a6897e4296c0f21042140f5e8d8da33ccc88731ef78d3132002a",
+  "material_sources": [
+    {
+      "path": "TODO.ia.md",
+      "file_sha256": "025ee32987e5f305ab8b7c56449c982421cc70605ad289d52512521e722e9ce0",
+      "first_line": 1,
+      "last_line": 11,
+      "partial": false
+    },
+    {
+      "path": "constructor/audit-causes.md",
+      "file_sha256": "acf07ab3e588b836a0dff8231485f1300f94de83cd2661b65808b537117b7952",
+      "first_line": 1,
+      "last_line": 25,
+      "partial": true
+    },
+    {
+      "path": "constructor/audit-remaining-failure-plan.md",
+      "file_sha256": "69bfb40d32ce4c65236005b96108180605883f78ea3aa86c6283a60d8c0dd77b",
+      "first_line": 620,
+      "last_line": 641,
+      "partial": true
+    },
+    {
+      "path": "constructor/supervisor-quality-validation.md",
+      "file_sha256": "45f69a71830e44d96ab6c63deaed63eb1055e3dde2d80b15ca1de3b79b94742a",
+      "first_line": 43,
+      "last_line": 54,
+      "partial": true
+    }
+  ],
+  "packet_sha256": "25eea04dc881bfe010b8b5b0c4ffc2f9c3c4128d800dffbcf99f8edd48d23cb3",
+  "scope_sha256": "88f7a6f6b043226a8c7a8455e0f6bbecb9d24bb87320b2df671f0d4c991739c9",
+  "incorporation": "Analise/conciliação inicial; sem aceite global."
+}
